@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Orbitron", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Exo 2", ui-sans-serif, system-ui, sans-serif;
+  --color-space-void: #030712;
+  --color-space-deep: #0a0f1f;
+  --color-space-mid: #111827;
+  --color-nebula: #1e1b4b;
+  --color-stellar: #38bdf8;
+  --color-solar: #fbbf24;
+  --color-mars: #f97316;
+  --color-aurora: #34d399;
+  --color-plasma: #a78bfa;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth antialiased;
+  }
+  body {
+    @apply min-h-dvh bg-[var(--color-space-void)] text-slate-200 font-[family-name:var(--font-body)];
+    background-image:
+      radial-gradient(ellipse 120% 80% at 50% -20%, rgba(56, 189, 248, 0.12), transparent),
+      radial-gradient(ellipse 80% 50% at 100% 50%, rgba(167, 139, 250, 0.08), transparent);
+  }
+  html[dir="rtl"] body {
+    direction: rtl;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 24px rgba(56, 189, 248, 0.45);
+  }
+  .border-glow {
+    box-shadow:
+      0 0 0 1px rgba(56, 189, 248, 0.25),
+      0 0 32px rgba(56, 189, 248, 0.12);
+  }
+  .glass {
+    @apply bg-slate-900/50 backdrop-blur-xl border border-white/10;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "brand": "Cosmic Academy",
+  "nav": {
+    "home": "Home",
+    "planets": "Planets",
+    "news": "NASA News",
+    "solar": "Solar System",
+    "chat": "AI Chat",
+    "missions": "Missions",
+    "compare": "Compare",
+    "liveThere": "Live There?",
+    "buildPlanet": "Build Planet",
+    "dashboard": "Dashboard",
+    "quiz": "Quiz",
+    "favorites": "Favorites"
+  },
+  "lang": {
+    "toggle": "AR"
+  }
+}
